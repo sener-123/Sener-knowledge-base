@@ -21,5 +21,24 @@ t_{米勒} = \frac{Q_{gd}}{I_{驱动}}
 $$
 
 MOS管发热计算：
-（１）导通损耗
-Ｐ＜ｓｕｂ＞＜＞
+（1）导通损耗 P<sub>cond</sub>
+$$
+P_{cond} = I_D^2 \times R_{DS(on)} \times D
+$$
+（2）开关损耗 P<sub>sw</sub>
+工程上常把电压和驱动电流给 Q<sub>gd</sub> 充电的时间就是交越时间 t<sub>cross</sub> 。
+	
+	$t_{cross(on)} \approx \frac{Q_{gd}}{I_{驱动(on)}}$
+	
+	$t_{cross(off)} \approx \frac{Q_{gd}}{I_{驱动(off)}}$
+
+
+
+
+
+
+
+
+
+
+
