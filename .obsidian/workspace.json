@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "电路知识/电容设计.md",
+                "file": "电路知识/电阻设计.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "电容设计"
+              "title": "电阻设计"
             }
           },
           {
@@ -217,7 +217,17 @@
   },
   "active": "5c45fffc30ea2808",
   "lastOpenFiles": [
+    "电路知识/Mos.md",
+    "电路知识/电阻设计.md",
+    "电路知识/电容设计.md",
     "电路知识/src/Snipaste_2026-12-04_18-45-46.jpg",
+    "LFS/knowledge.md",
+    "Pasted image 20260710204259.png",
+    "Pasted image 20260712121508.png",
+    "Pasted image 20260716132647.png",
+    "Pasted image 20260806162337.png",
+    "Pasted image 20260806162357.png",
+    "Pasted image 20260806092504.png",
     "AC-DC整流/二极管不控整流.md",
     "FPGA/01Verilog 语法.md",
     "FPGA/Verilog Testbench笔记.md",
@@ -227,12 +237,9 @@
     "GDB/04变量监控与查看/变量与内存监控.md",
     "GDB/02断点管理/断点详解.md",
     "GDB/01基础入门/GDB基础入门.md",
-    "电路知识/电容设计.md",
     "电路知识/src",
     "电路知识/新建文件夹",
-    "电路知识/电阻设计.md",
     "电路知识/I2C设计.md",
-    "电路知识/Mos.md",
     "高速信号线设计/10USB设计/USB设计.md",
     "电路知识",
     "高速信号线设计/09SD卡设计/SD卡设计.md",
@@ -243,7 +250,6 @@
     "高速信号线设计/BGA芯片.md",
     "高速信号线设计/01阻抗与特征阻抗/阻抗与特征阻抗.md",
     "linux设备树.md",
-    "LFS/knowledge.md",
     "未命名.canvas",
     "LFS",
     "高速信号线设计/04信号回流/信号回流.md",
@@ -254,13 +260,7 @@
     "FPGA/src/Pasted image 20260829084003.png",
     "FPGA/src",
     "FPGA",
-    "Pasted image 20260710204259.png",
-    "Pasted image 20260712121508.png",
-    "Pasted image 20260806092504.png",
-    "Pasted image 20260806162337.png",
-    "Pasted image 20260806162357.png",
     "AC-DC整流/src/Pasted image 20260805231922.png",
-    "AC-DC整流/src/Pasted image 20260805194302.png",
     "02-设备树精解-引脚复用与GPIO配置.md.tmp.5064.2fc2495b8820",
     "02-设备树精解-引脚复用与GPIO配置.md.tmp.5064.a2ed62007fb8"
   ]
