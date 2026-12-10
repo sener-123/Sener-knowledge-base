@@ -1,0 +1,5 @@
+# Obsidian 的本地界面状态：窗口布局、当前标签页、最近打开文件列表。
+# 每台设备各不相同，且 Obsidian 每次操作都会改写它；
+# 一旦纳入版本控制，多设备自动备份必然反复产生合并冲突。
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
