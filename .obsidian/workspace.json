@@ -215,11 +215,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5c45fffc30ea2808",
+  "active": "9cc8dec71b9da687",
   "lastOpenFiles": [
+    "电机/未命名",
+    "电机/未命名.md",
+    "电路知识/Mos.md",
+    "电机",
     "电路知识/BJT.md",
     "电路知识/电阻设计.md",
-    "电路知识/Mos.md",
     "电路知识/电容设计.md",
     "电路知识/src/Snipaste_2026-12-04_18-45-46.jpg",
     "LFS/knowledge.md",
@@ -253,8 +256,6 @@
     "linux设备树.md",
     "未命名.canvas",
     "LFS",
-    "高速信号线设计/04信号回流/信号回流.md",
-    "高速信号线设计/05共模与差模/共模与差模.md",
     "nzp206.tmp",
     "高速信号线设计.zip",
     "FPGA/src/Pasted image 20260829084149.png",
@@ -262,7 +263,6 @@
     "FPGA/src",
     "FPGA",
     "AC-DC整流/src/Pasted image 20260805231922.png",
-    "02-设备树精解-引脚复用与GPIO配置.md.tmp.5064.2fc2495b8820",
-    "02-设备树精解-引脚复用与GPIO配置.md.tmp.5064.a2ed62007fb8"
+    "02-设备树精解-引脚复用与GPIO配置.md.tmp.5064.2fc2495b8820"
   ]
 }
