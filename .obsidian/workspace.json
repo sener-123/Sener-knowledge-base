@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "电路知识/Mos.md",
+                "file": "电机/BLDC/BEMF.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mos"
+              "title": "BEMF"
             }
           },
           {
@@ -215,11 +215,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9cc8dec71b9da687",
+  "active": "5c45fffc30ea2808",
   "lastOpenFiles": [
-    "电机/未命名",
-    "电机/未命名.md",
     "电路知识/Mos.md",
+    "电机/BLDC/BEMF.md",
+    "电机/BLDC",
+    "电机/未命名.md",
     "电机",
     "电路知识/BJT.md",
     "电路知识/电阻设计.md",
@@ -262,7 +263,6 @@
     "FPGA/src/Pasted image 20260829084003.png",
     "FPGA/src",
     "FPGA",
-    "AC-DC整流/src/Pasted image 20260805231922.png",
-    "02-设备树精解-引脚复用与GPIO配置.md.tmp.5064.2fc2495b8820"
+    "AC-DC整流/src/Pasted image 20260805231922.png"
   ]
 }
