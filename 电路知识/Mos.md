@@ -32,8 +32,8 @@ $$
 	
 	$t_{cross(off)} \approx \frac{Q_{gd}}{I_{驱动(off)}}$
 
-计算单次开损耗: $E_{on} = \frac{1}{2} \times V_{DS} \times I_D \times t_{cross(on)}$
-关损耗: $E_{off} = \frac{1}{2} \times V_{DS} \times I_D \times t_{cross(off)}$
+计算单次开损耗:  $E_{on} = \frac{1}{2} \times V_{DS} \times I_D \times t_{cross(on)}$
+关损耗:  $E_{off} = \frac{1}{2} \times V_{DS} \times I_D \times t_{cross(off)}$
 计算总开关损耗功率,乘以开关频率 f<sub>sw</sub> 
 
 $$
@@ -41,7 +41,7 @@ P_{sw} = (E_{on} + E_{off}) \times f_{sw}
 $$
 （3）栅极驱动损耗 P<sub>gate</sub> ——通常忽略
 $$
-P_{gate} = Q_g \times (V_{GS(on)} \times V_{GS(off)}) \times f_{sw}
+P_{gate} = Q_g \times (V_{GS(on)} - V_{GS(off)}) \times f_{sw}
 $$
 
 
