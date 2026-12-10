@@ -20,6 +20,16 @@
               "icon": "lucide-file",
               "title": "Mos"
             }
+          },
+          {
+            "id": "024769e8d74c6a8e",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
           }
         ]
       }
@@ -80,8 +90,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "6b7581e29f89de48",
@@ -191,7 +200,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 513.5
+    "width": 554.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -209,13 +218,9 @@
   "active": "5c45fffc30ea2808",
   "lastOpenFiles": [
     "电路知识/BJT.md",
-    "电路知识/电容设计.md",
-    "未命名.md",
-    "电路知识/Mos.md",
-    "电路知识/I2C设计.md",
-    "GDB/01基础入门/GDB基础入门.md",
-    "自控原理",
     "电路知识/电阻设计.md",
+    "电路知识/Mos.md",
+    "电路知识/电容设计.md",
     "电路知识/src/Snipaste_2026-12-04_18-45-46.jpg",
     "LFS/knowledge.md",
     "Pasted image 20260710204259.png",
@@ -232,8 +237,10 @@
     "GDB/03调试执行控制/执行控制与函数调试.md",
     "GDB/04变量监控与查看/变量与内存监控.md",
     "GDB/02断点管理/断点详解.md",
+    "GDB/01基础入门/GDB基础入门.md",
     "电路知识/src",
     "电路知识/新建文件夹",
+    "电路知识/I2C设计.md",
     "高速信号线设计/10USB设计/USB设计.md",
     "电路知识",
     "高速信号线设计/09SD卡设计/SD卡设计.md",
@@ -247,6 +254,7 @@
     "未命名.canvas",
     "LFS",
     "高速信号线设计/04信号回流/信号回流.md",
+    "高速信号线设计/05共模与差模/共模与差模.md",
     "nzp206.tmp",
     "高速信号线设计.zip",
     "FPGA/src/Pasted image 20260829084149.png",
@@ -254,6 +262,7 @@
     "FPGA/src",
     "FPGA",
     "AC-DC整流/src/Pasted image 20260805231922.png",
-    "02-设备树精解-引脚复用与GPIO配置.md.tmp.5064.2fc2495b8820"
+    "02-设备树精解-引脚复用与GPIO配置.md.tmp.5064.2fc2495b8820",
+    "02-设备树精解-引脚复用与GPIO配置.md.tmp.5064.a2ed62007fb8"
   ]
 }
