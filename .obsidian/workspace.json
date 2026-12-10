@@ -13,12 +13,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "电路知识/Mos.md",
+                "file": "电机/BLDC/BEMF.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mos"
+              "title": "BEMF"
+            }
+          },
+          {
+            "id": "024769e8d74c6a8e",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
             }
           }
         ]
@@ -184,23 +194,13 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
-          },
-          {
-            "id": "81cc74db0ddc8f80",
-            "type": "leaf",
-            "state": {
-              "type": "copilot-agent-chat-view",
-              "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Chat"
-            }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 513.5
+    "width": 554.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -212,40 +212,19 @@
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
       "realclaudian:Open Claudian": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:新建绘图文件": false,
-      "copilot:Open Copilot Chat": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "81cc74db0ddc8f80",
+  "active": "5c45fffc30ea2808",
   "lastOpenFiles": [
-    "copilot/skills/json-canvas/SKILL.md",
-    "copilot/skills/json-canvas/LICENSE",
-    "copilot/skills/json-canvas/references/EXAMPLES.md",
-    "copilot/skills/json-canvas/references",
-    "copilot/skills/json-canvas",
-    "copilot/skills/obsidian-bases/SKILL.md",
-    "copilot/skills/obsidian-bases/LICENSE",
-    "copilot/skills/obsidian-bases/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
-    "copilot/skills/obsidian-bases/references",
-    "copilot/skills/obsidian-bases",
-    "copilot/skills/obsidian-markdown/SKILL.md",
-    "copilot/skills/obsidian-markdown/LICENSE",
-    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
-    "copilot/skills/obsidian-markdown/references/EMBEDS.md",
-    "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
-    "copilot/skills/obsidian-markdown/references",
-    "copilot/skills/obsidian-markdown",
-    "copilot/skills",
-    "Excalidraw/Drawing 2026-12-09 21.56.08.excalidraw.md",
     "电路知识/Mos.md",
+    "电机/BLDC/BEMF.md",
+    "电机/BLDC",
+    "电机/未命名.md",
+    "电机",
     "电路知识/BJT.md",
-    "电路知识/电容设计.md",
-    "未命名.md",
-    "电路知识/I2C设计.md",
-    "GDB/01基础入门/GDB基础入门.md",
     "电路知识/电阻设计.md",
+    "电路知识/电容设计.md",
     "电路知识/src/Snipaste_2026-12-04_18-45-46.jpg",
     "LFS/knowledge.md",
     "Pasted image 20260710204259.png",
@@ -262,9 +241,28 @@
     "GDB/03调试执行控制/执行控制与函数调试.md",
     "GDB/04变量监控与查看/变量与内存监控.md",
     "GDB/02断点管理/断点详解.md",
+    "GDB/01基础入门/GDB基础入门.md",
+    "电路知识/src",
+    "电路知识/新建文件夹",
+    "电路知识/I2C设计.md",
+    "高速信号线设计/10USB设计/USB设计.md",
+    "电路知识",
+    "高速信号线设计/09SD卡设计/SD卡设计.md",
+    "高速信号线设计/06EMC基础知识/EMC基础知识和db的概念.md",
+    "高速信号线设计/11网络设计/网络设计.md",
+    "高速信号线设计/12DDR设计/DDR设计.md",
+    "高速信号线设计/去耦电容.md",
+    "高速信号线设计/BGA芯片.md",
+    "高速信号线设计/01阻抗与特征阻抗/阻抗与特征阻抗.md",
+    "linux设备树.md",
     "未命名.canvas",
+    "LFS",
+    "nzp206.tmp",
+    "高速信号线设计.zip",
     "FPGA/src/Pasted image 20260829084149.png",
     "FPGA/src/Pasted image 20260829084003.png",
+    "FPGA/src",
+    "FPGA",
     "AC-DC整流/src/Pasted image 20260805231922.png"
   ]
 }
