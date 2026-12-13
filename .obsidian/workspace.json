@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "电机/BLDC/BEMF.md",
+                "file": "电路知识/BJT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BEMF"
+              "title": "BJT"
             }
           },
           {
@@ -215,14 +215,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5c45fffc30ea2808",
+  "active": "8e440f40ca59b5c4",
   "lastOpenFiles": [
     "电路知识/Mos.md",
+    "电路知识/BJT.md",
     "电机/BLDC/BEMF.md",
     "电机/BLDC",
     "电机/未命名.md",
     "电机",
-    "电路知识/BJT.md",
     "电路知识/电阻设计.md",
     "电路知识/电容设计.md",
     "电路知识/src/Snipaste_2026-12-04_18-45-46.jpg",
