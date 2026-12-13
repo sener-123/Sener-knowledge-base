@@ -1,5 +1,19 @@
-# Obsidian 的本地界面状态：窗口布局、当前标签页、最近打开文件列表。
-# 每台设备各不相同，且 Obsidian 每次操作都会改写它；
-# 一旦纳入版本控制，多设备自动备份必然反复产生合并冲突。
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
+# ===== Obsidian 本地配置（每台设备各自维护，不跨设备同步）=====
+# 窗口布局、打开的标签页、插件二进制、插件设置都属于“本地环境”。
+# 一旦纳入版本控制，多设备自动备份会反复产生合并冲突，
+# 还会把一台电脑的插件/配置强行推到另一台电脑上。
+.obsidian/
+.trash/
+
+# ===== AI 工具 / 编辑器的本地环境 =====
+.claude/
+.claudian/
+.copilot/
+.opencode/
+copilot/
+.memsearch/
+
+# ===== 系统文件 =====
+Thumbs.db
+desktop.ini
+.DS_Store
