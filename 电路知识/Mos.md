@@ -25,6 +25,9 @@ MOS管发热计算：
 $$
 P_{cond} = I_D^2 \times R_{DS(on)} \times D
 $$
+用最大冷态电阻乘典型温度倍率得到工程估计。这个倍率根据看表 $R_{ds(on)}$ 得出。
+
+
 （2）开关损耗 P<sub>sw</sub>
 工程上常把电压和驱动电流给 Q<sub>gd</sub> 充电的时间就是交越时间 t<sub>cross</sub> 。
 	
@@ -34,6 +37,9 @@ $$
 
 计算单次开损耗:  $E_{on} = \frac{1}{2} \times V_{DS} \times I_D \times t_{cross(on)}$
 关损耗:  $E_{off} = \frac{1}{2} \times V_{DS} \times I_D \times t_{cross(off)}$
+在手册中一般为上升时间 $t_r$ 和下降时间 $t_f$ , 在计算过程中可以向上取整，取大值根据实际情况取最大值。
+
+
 计算总开关损耗功率,乘以开关频率 f<sub>sw</sub> 
 
 $$
