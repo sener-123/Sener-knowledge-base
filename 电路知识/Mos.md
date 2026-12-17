@@ -26,7 +26,7 @@ $$
 P_{cond} = I_D^2 \times R_{DS(on)} \times D
 $$
 用最大冷态电阻乘典型温度倍率得到工程估计。这个倍率根据看表 $R_{ds(on)}$ 得出。
-
+  
 
 （2）开关损耗 P<sub>sw</sub>
 工程上常把电压和驱动电流给 Q<sub>gd</sub> 充电的时间就是交越时间 t<sub>cross</sub> 。
